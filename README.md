@@ -4,7 +4,7 @@
 
 Public on-demand and listed GPU rental prices from 25 cloud providers (H100, H200, B200, B300, GB200, GB300, A100, L40S, MI300X, MI355X), with a source URL and check date on every row. Normalized to USD per GPU-hour.
 
-This repo is the open data behind the [Hundredth Run compute desk](https://hundredthrun-compute-desk.pages.dev). Live tables, provider pages and a [GPU memory and cost calculator](https://hundredthrun-compute-desk.pages.dev/calculator) are on the site. A JSON API is at [/api/v1/prices.json](https://hundredthrun-compute-desk.pages.dev/api/v1/prices.json).
+This repo is the open data behind the [Hundredth Run compute desk](https://hundredthrun.com). Live tables, provider pages and a [GPU memory and cost calculator](https://hundredthrun.com/calculator) are on the site. A JSON API is at [/api/v1/prices.json](https://hundredthrun.com/api/v1/prices.json).
 
 Also on [Hugging Face](https://huggingface.co/datasets/hundredthrun/gpu-cloud-prices) and [Kaggle](https://www.kaggle.com/datasets/hundredthrun/gpu-cloud-rental-prices), with a quick [cheapest-price browser](https://huggingface.co/spaces/hundredthrun/gpu-cloud-prices) as a Hugging Face Space. To call the JSON API without writing code, fork the public [Postman collection](https://www.postman.com/hundredthrun/hundredth-run-gpu-prices/overview). To query it with SQL in the browser, open the versioned [DoltHub database](https://www.dolthub.com/repositories/hundredthrun/gpu-cloud-prices). To chart the live API in a notebook, fork the [Observable notebook](https://observablehq.com/@hundredthrun/gpu-cloud-rental-prices-live). To try the endpoints in a browser API console, use the free [RapidAPI Hub listing](https://rapidapi.com/HundredthRun/api/hundredth-run-gpu-prices).
 
@@ -16,7 +16,7 @@ A free remote MCP server answers live price questions in Claude, Cursor or any M
 {"mcpServers": {"gpu-prices": {"type": "http", "url": "https://hundredthrun-compute-desk.pages.dev/mcp"}}}
 ```
 
-Tools: `list_gpus`, `cheapest_gpu` (for example H100), and `get_prices` (filter by GPU, provider, on_demand, spot or reserved). Every answer carries the source URL and date checked. Docs: https://hundredthrun-compute-desk.pages.dev/open-data
+Tools: `list_gpus`, `cheapest_gpu` (for example H100), and `get_prices` (filter by GPU, provider, on_demand, spot or reserved). Every answer carries the source URL and date checked. Docs: https://hundredthrun.com/open-data
 
 ### Cline
 
@@ -100,7 +100,7 @@ The script checks the data has rows and the key columns, copies only changed fil
 
 ## License
 
-Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Hundredth Run compute desk" with a link to https://hundredthrun-compute-desk.pages.dev.
+Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Hundredth Run compute desk" with a link to https://hundredthrun.com.
 Code in `scripts/` and `tests/`: MIT.
 
 Corrections are welcome as issues or pull requests, with a link to the provider page.

@@ -21,126 +21,126 @@
    "confidence",
    "notes"
   ],
-  "generated": "2026-12-08T09:20:32-08:00",
+  "generated": "2026-12-15T09:13:33-08:00",
   "rows": 220,
   "provider_status": {
    "Lambda": {
     "status": "OK",
     "rows": 21,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://lambda.ai/pricing"
    },
    "CoreWeave": {
     "status": "OK",
     "rows": 8,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.coreweave.com/pricing"
    },
    "RunPod": {
     "status": "OK",
     "rows": 9,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.runpod.io/pricing"
    },
    "Nebius": {
     "status": "OK",
     "rows": 14,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.nebius.com/prices"
    },
    "Crusoe": {
     "status": "OK",
     "rows": 11,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.crusoe.ai/cloud/pricing"
    },
    "Hyperstack": {
     "status": "OK",
     "rows": 19,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.hyperstack.cloud/gpu-pricing"
    },
    "Together AI": {
     "status": "OK",
     "rows": 16,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.together.ai/pricing"
    },
    "DigitalOcean": {
     "status": "OK",
     "rows": 7,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.digitalocean.com/pricing/gpu-droplets"
    },
    "Verda": {
     "status": "OK",
     "rows": 16,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://verda.com/pricing"
    },
    "Modal": {
     "status": "OK",
     "rows": 7,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://modal.com/pricing"
    },
    "Thunder Compute": {
     "status": "OK",
     "rows": 2,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://thundercompute.com/pricing"
    },
    "Voltage Park": {
     "status": "OK",
     "rows": 2,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.voltagepark.com/pricing"
    },
    "Massed Compute": {
     "status": "OK",
     "rows": 6,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.massedcompute.com/pricing/"
    },
    "Civo": {
     "status": "OK",
     "rows": 27,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://www.civo.com/pricing"
    },
    "FlexiCloud (broker)": {
     "status": "OK",
     "rows": 4,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://flexicloud.co/"
    },
    "Microsoft Azure": {
     "status": "OK",
     "rows": 9,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://prices.azure.com/api/retail/prices"
    },
    "Oracle Cloud (OCI)": {
     "status": "OK",
     "rows": 10,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD"
    },
    "Amazon Web Services": {
@@ -154,7 +154,7 @@
     "status": "OK",
     "rows": 12,
     "rejected_out_of_range": 0,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "url": "https://console.vast.ai/api/v0/bundles/"
    }
   },
@@ -188,6 +188,26 @@
    "notes": "'Starting at' price. Read by hand from the page on 2026-11-01. Region and plan dependent."
   },
   {
+   "provider": "Vast.ai",
+   "gpu": "H100",
+   "variant": "SXM 80GB (marketplace)",
+   "gpus_per_unit": "4",
+   "price_usd_per_gpu_hr": "1.7339",
+   "price_type": "on_demand",
+   "term": "none",
+   "region": "global marketplace",
+   "billing_unit": "per second, market price",
+   "price_as_listed": "from $6.94/hr for 4x H100 (lowest of 8 verified offers)",
+   "derivation": "6.9356 / 4",
+   "availability_note": "",
+   "lead_time_class": "instant_self_serve",
+   "source_url": "https://cloud.vast.ai/create/",
+   "date_checked": "2026-12-15",
+   "fetch_method": "public_api",
+   "confidence": "medium",
+   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
+  },
+  {
    "provider": "Voltage Park",
    "gpu": "H100",
    "variant": "HGX",
@@ -202,7 +222,7 @@
    "availability_note": "Page: self-serve, up within 15 mins, no minimum terms",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.voltagepark.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "low",
    "notes": "Only a FAQ sentence gives a price ('starting at'). The pricing cards say Contact for pricing."
@@ -211,18 +231,38 @@
    "provider": "Vast.ai",
    "gpu": "H100",
    "variant": "PCIe 80GB (marketplace)",
-   "gpus_per_unit": "2",
-   "price_usd_per_gpu_hr": "2.5344",
+   "gpus_per_unit": "1",
+   "price_usd_per_gpu_hr": "2.3784",
    "price_type": "on_demand",
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $5.07/hr for 2x H100 (lowest of 2 verified offers)",
-   "derivation": "5.0689 / 2",
+   "price_as_listed": "from $2.38/hr for 1x H100 (lowest of 4 verified offers)",
+   "derivation": "",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
+   "fetch_method": "public_api",
+   "confidence": "medium",
+   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
+  },
+  {
+   "provider": "Vast.ai",
+   "gpu": "H100",
+   "variant": "NVL 94GB (marketplace)",
+   "gpus_per_unit": "1",
+   "price_usd_per_gpu_hr": "2.4022",
+   "price_type": "on_demand",
+   "term": "none",
+   "region": "global marketplace",
+   "billing_unit": "per second, market price",
+   "price_as_listed": "from $2.40/hr for 1x H100 (lowest of 2 verified offers)",
+   "derivation": "",
+   "availability_note": "",
+   "lead_time_class": "instant_self_serve",
+   "source_url": "https://cloud.vast.ai/create/",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -242,7 +282,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -262,30 +302,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
-  },
-  {
-   "provider": "Vast.ai",
-   "gpu": "H100",
-   "variant": "NVL 94GB (marketplace)",
-   "gpus_per_unit": "1",
-   "price_usd_per_gpu_hr": "2.8156",
-   "price_type": "on_demand",
-   "term": "none",
-   "region": "global marketplace",
-   "billing_unit": "per second, market price",
-   "price_as_listed": "from $2.82/hr for 1x H100 (lowest of 3 verified offers)",
-   "derivation": "",
-   "availability_note": "",
-   "lead_time_class": "instant_self_serve",
-   "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
-   "fetch_method": "public_api",
-   "confidence": "medium",
-   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
   },
   {
    "provider": "RunPod",
@@ -302,7 +322,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -322,7 +342,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -342,7 +362,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.massedcompute.com/pricing/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Page does not state region or availability. Prices are for the instance shown."
@@ -362,7 +382,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -382,7 +402,7 @@
    "availability_note": "Page: persistent GPU machines, ready to SSH into in minutes",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://thundercompute.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -402,7 +422,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.massedcompute.com/pricing/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Page does not state region or availability. Prices are for the instance shown."
@@ -422,7 +442,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -442,30 +462,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
-  },
-  {
-   "provider": "Vast.ai",
-   "gpu": "H100",
-   "variant": "SXM 80GB (marketplace)",
-   "gpus_per_unit": "1",
-   "price_usd_per_gpu_hr": "3.938",
-   "price_type": "on_demand",
-   "term": "none",
-   "region": "global marketplace",
-   "billing_unit": "per second, market price",
-   "price_as_listed": "from $3.94/hr for 1x H100 (lowest of 2 verified offers)",
-   "derivation": "",
-   "availability_note": "",
-   "lead_time_class": "instant_self_serve",
-   "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
-   "fetch_method": "public_api",
-   "confidence": "medium",
-   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
   },
   {
    "provider": "Together AI",
@@ -482,7 +482,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "GPU Clusters product. Page also shows a separate Dedicated Endpoints table with different prices."
@@ -502,7 +502,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -522,7 +522,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -542,7 +542,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -562,7 +562,7 @@
    "availability_note": "Reserved and committed: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -582,7 +582,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -602,7 +602,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -622,7 +622,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -642,7 +642,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -662,7 +662,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -722,7 +722,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -742,7 +742,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -762,10 +762,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: Oracle Cloud Infrastructure - Compute - GPU - H100. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: Oracle Cloud Infrastructure - Compute - GPU - H100. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Microsoft Azure",
@@ -782,7 +782,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -802,7 +802,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -822,7 +822,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -842,7 +842,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -862,7 +862,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -882,7 +882,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -902,7 +902,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -922,7 +922,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -942,7 +942,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -962,7 +962,7 @@
    "availability_note": "Page: available now; lead time per region is quoted in writing within about one working day; B300 allocation is the tightest",
    "lead_time_class": "contact_sales",
    "source_url": "https://flexicloud.co/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Broker quote floor, not an on-demand price. Minimum one 8-GPU node, one-year minimum. Actual rate depends on region, term and node count."
@@ -982,7 +982,7 @@
    "availability_note": "Page: new pricing effective August 1, 2026. Reserved: contact sales.",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1002,7 +1002,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1022,7 +1022,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1042,7 +1042,7 @@
    "availability_note": "1-Click Cluster: talk to sales",
    "lead_time_class": "contact_sales",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Cluster price includes the cluster network. Count is the minimum cluster size for that price."
@@ -1062,7 +1062,7 @@
    "availability_note": "1-Click Cluster: talk to sales",
    "lead_time_class": "contact_sales",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Cluster price includes the cluster network. Count is the minimum cluster size for that price."
@@ -1082,7 +1082,7 @@
    "availability_note": "1-Click Cluster: talk to sales",
    "lead_time_class": "contact_sales",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Cluster price includes the cluster network. Count is the minimum cluster size for that price."
@@ -1102,7 +1102,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Dynamic spot-like price, 'from' is the lowest seen at fetch time."
@@ -1122,7 +1122,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -1142,7 +1142,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": ""
@@ -1162,7 +1162,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1182,7 +1182,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -1202,7 +1202,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1242,7 +1242,7 @@
    "availability_note": "Page: Long-Term Reserve, 6+ month contracts, 32 to 8000+ H100 GPUs",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.voltagepark.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1331,18 +1331,18 @@
    "provider": "Vast.ai",
    "gpu": "H200",
    "variant": "NVL 141GB (marketplace)",
-   "gpus_per_unit": "1",
-   "price_usd_per_gpu_hr": "3.4689",
+   "gpus_per_unit": "2",
+   "price_usd_per_gpu_hr": "3.2056",
    "price_type": "on_demand",
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $3.47/hr for 1x H200 (lowest of 25 verified offers)",
-   "derivation": "",
+   "price_as_listed": "from $6.41/hr for 2x H200 (lowest of 35 verified offers)",
+   "derivation": "6.4111 / 2",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -1362,10 +1362,30 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
+  },
+  {
+   "provider": "Vast.ai",
+   "gpu": "H200",
+   "variant": "SXM 141GB (marketplace)",
+   "gpus_per_unit": "1",
+   "price_usd_per_gpu_hr": "3.5599",
+   "price_type": "on_demand",
+   "term": "none",
+   "region": "global marketplace",
+   "billing_unit": "per second, market price",
+   "price_as_listed": "from $3.56/hr for 1x H200 (lowest of 14 verified offers)",
+   "derivation": "",
+   "availability_note": "",
+   "lead_time_class": "instant_self_serve",
+   "source_url": "https://cloud.vast.ai/create/",
+   "date_checked": "2026-12-15",
+   "fetch_method": "public_api",
+   "confidence": "medium",
+   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
   },
   {
    "provider": "Massed Compute",
@@ -1382,7 +1402,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.massedcompute.com/pricing/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Page does not state region or availability. Prices are for the instance shown."
@@ -1402,30 +1422,10 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
-  },
-  {
-   "provider": "Vast.ai",
-   "gpu": "H200",
-   "variant": "SXM 141GB (marketplace)",
-   "gpus_per_unit": "1",
-   "price_usd_per_gpu_hr": "4.6075",
-   "price_type": "on_demand",
-   "term": "none",
-   "region": "global marketplace",
-   "billing_unit": "per second, market price",
-   "price_as_listed": "from $4.61/hr for 1x H200 (lowest of 7 verified offers)",
-   "derivation": "",
-   "availability_note": "",
-   "lead_time_class": "instant_self_serve",
-   "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
-   "fetch_method": "public_api",
-   "confidence": "medium",
-   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
   },
   {
    "provider": "Hyperstack",
@@ -1442,7 +1442,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1462,7 +1462,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -1482,7 +1482,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -1502,7 +1502,7 @@
    "availability_note": "Reserved and committed: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1522,7 +1522,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "GPU Clusters product. Page also shows a separate Dedicated Endpoints table with different prices."
@@ -1542,7 +1542,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1582,7 +1582,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1602,10 +1602,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: OCI - Compute - GPU - H200. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: OCI - Compute - GPU - H200. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Modal",
@@ -1622,7 +1622,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -1642,7 +1642,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -1662,7 +1662,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -1682,7 +1682,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -1702,7 +1702,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -1722,7 +1722,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -1742,7 +1742,7 @@
    "availability_note": "Page: available now; lead time per region is quoted in writing within about one working day; B300 allocation is the tightest",
    "lead_time_class": "contact_sales",
    "source_url": "https://flexicloud.co/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Broker quote floor, not an on-demand price. Minimum one 8-GPU node, one-year minimum. Actual rate depends on region, term and node count."
@@ -1762,7 +1762,7 @@
    "availability_note": "Page: new pricing effective August 1, 2026. Reserved: contact sales.",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1782,7 +1782,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1802,7 +1802,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1822,7 +1822,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Dynamic spot-like price, 'from' is the lowest seen at fetch time."
@@ -1842,7 +1842,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1862,7 +1862,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1888,26 +1888,6 @@
    "notes": "See H100 row."
   },
   {
-   "provider": "Vast.ai",
-   "gpu": "B200",
-   "variant": "SXM 180GB (marketplace)",
-   "gpus_per_unit": "2",
-   "price_usd_per_gpu_hr": "6.5639",
-   "price_type": "on_demand",
-   "term": "none",
-   "region": "global marketplace",
-   "billing_unit": "per second, market price",
-   "price_as_listed": "from $13.13/hr for 2x B200 (lowest of 6 verified offers)",
-   "derivation": "13.1278 / 2",
-   "availability_note": "",
-   "lead_time_class": "instant_self_serve",
-   "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
-   "fetch_method": "public_api",
-   "confidence": "medium",
-   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
-  },
-  {
    "provider": "Hyperstack",
    "gpu": "B200",
    "variant": "",
@@ -1922,7 +1902,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1942,7 +1922,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1962,7 +1942,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -1982,7 +1962,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2002,10 +1982,30 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
+  },
+  {
+   "provider": "Vast.ai",
+   "gpu": "B200",
+   "variant": "SXM 180GB (marketplace)",
+   "gpus_per_unit": "8",
+   "price_usd_per_gpu_hr": "8.1253",
+   "price_type": "on_demand",
+   "term": "none",
+   "region": "global marketplace",
+   "billing_unit": "per second, market price",
+   "price_as_listed": "from $65.00/hr for 8x B200 (lowest of 13 verified offers)",
+   "derivation": "65.0021 / 8",
+   "availability_note": "",
+   "lead_time_class": "instant_self_serve",
+   "source_url": "https://cloud.vast.ai/create/",
+   "date_checked": "2026-12-15",
+   "fetch_method": "public_api",
+   "confidence": "medium",
+   "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
   },
   {
    "provider": "Crusoe",
@@ -2022,7 +2022,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -2042,7 +2042,7 @@
    "availability_note": "Reserved and committed: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2062,7 +2062,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -2082,7 +2082,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "GPU Clusters product. Page also shows a separate Dedicated Endpoints table with different prices."
@@ -2102,7 +2102,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2122,10 +2122,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: OCI - Compute - GPU - B200. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: OCI - Compute - GPU - B200. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Amazon Web Services",
@@ -2162,7 +2162,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2182,7 +2182,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -2202,7 +2202,7 @@
    "availability_note": "Page: available now; lead time per region is quoted in writing within about one working day; B300 allocation is the tightest",
    "lead_time_class": "contact_sales",
    "source_url": "https://flexicloud.co/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Broker quote floor, not an on-demand price. Minimum one 8-GPU node, one-year minimum. Actual rate depends on region, term and node count."
@@ -2222,7 +2222,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2242,7 +2242,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2262,7 +2262,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2282,7 +2282,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -2302,7 +2302,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2322,7 +2322,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2342,7 +2342,7 @@
    "availability_note": "1-Click Cluster: talk to sales",
    "lead_time_class": "contact_sales",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Cluster price includes the cluster network. Count is the minimum cluster size for that price."
@@ -2362,7 +2362,7 @@
    "availability_note": "1-Click Cluster: talk to sales",
    "lead_time_class": "contact_sales",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Cluster price includes the cluster network. Count is the minimum cluster size for that price."
@@ -2382,7 +2382,7 @@
    "availability_note": "1-Click Cluster: talk to sales",
    "lead_time_class": "contact_sales",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Cluster price includes the cluster network. Count is the minimum cluster size for that price."
@@ -2402,7 +2402,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Dynamic spot-like price, 'from' is the lowest seen at fetch time."
@@ -2422,7 +2422,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2442,7 +2442,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2502,7 +2502,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2522,7 +2522,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -2542,7 +2542,7 @@
    "availability_note": "Reserved and committed: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2562,7 +2562,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -2582,7 +2582,7 @@
    "availability_note": "Page header: B300 on-demand in August, reserved private clusters in Q4 (banner text, may be out of date)",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2602,7 +2602,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "GPU Clusters product. Page also shows a separate Dedicated Endpoints table with different prices."
@@ -2622,7 +2622,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2642,10 +2642,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: Oracle Cloud Infrastructure - Compute - GPU - B300. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: Oracle Cloud Infrastructure - Compute - GPU - B300. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Amazon Web Services",
@@ -2682,7 +2682,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2702,7 +2702,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -2722,7 +2722,7 @@
    "availability_note": "Page: available now; lead time per region is quoted in writing within about one working day; B300 allocation is the tightest",
    "lead_time_class": "contact_sales",
    "source_url": "https://flexicloud.co/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Broker quote floor, not an on-demand price. Minimum one 8-GPU node, one-year minimum. Actual rate depends on region, term and node count."
@@ -2742,7 +2742,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2762,7 +2762,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2782,7 +2782,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -2802,7 +2802,7 @@
    "availability_note": "Page: new pricing effective August 1, 2026. Reserved: contact sales.",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2822,7 +2822,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2842,7 +2842,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2862,7 +2862,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Dynamic spot-like price, 'from' is the lowest seen at fetch time."
@@ -2882,7 +2882,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.together.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2902,7 +2902,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2922,7 +2922,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2942,7 +2942,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -2962,10 +2962,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: OCI - Compute - GPU - GB200. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: OCI - Compute - GPU - GB200. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Microsoft Azure",
@@ -2982,7 +2982,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "medium",
    "notes": "GPU count per VM is from Azure VM size docs (ND GB200-v6 has 4 GPUs), not from the price API. Retail list price, US dollars, Linux, pay as you go."
@@ -3002,7 +3002,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3022,7 +3022,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3042,7 +3042,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3062,10 +3062,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: OCI - Compute - GPU - GB300. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: OCI - Compute - GPU - GB300. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Verda",
@@ -3082,7 +3082,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3102,7 +3102,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3122,7 +3122,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3142,7 +3142,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3152,17 +3152,17 @@
    "gpu": "A100",
    "variant": "PCIe 40GB (marketplace)",
    "gpus_per_unit": "4",
-   "price_usd_per_gpu_hr": "0.347",
+   "price_usd_per_gpu_hr": "0.5341",
    "price_type": "on_demand",
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $1.39/hr for 4x A100 (lowest of 17 verified offers)",
-   "derivation": "1.3881 / 4",
+   "price_as_listed": "from $2.14/hr for 4x A100 (lowest of 23 verified offers)",
+   "derivation": "2.1363 / 4",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -3177,12 +3177,12 @@
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $4.27/hr for 8x A100 (lowest of 10 verified offers)",
+   "price_as_listed": "from $4.27/hr for 8x A100 (lowest of 20 verified offers)",
    "derivation": "4.2726 / 8",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -3197,12 +3197,12 @@
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $3.47/hr for 4x A100 (lowest of 7 verified offers)",
+   "price_as_listed": "from $3.47/hr for 4x A100 (lowest of 11 verified offers)",
    "derivation": "3.4689 / 4",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -3212,17 +3212,17 @@
    "gpu": "A100",
    "variant": "SXM4 80GB (marketplace)",
    "gpus_per_unit": "2",
-   "price_usd_per_gpu_hr": "0.9352",
+   "price_usd_per_gpu_hr": "0.9878",
    "price_type": "on_demand",
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $1.87/hr for 2x A100 (lowest of 14 verified offers)",
-   "derivation": "1.8704 / 2",
+   "price_as_listed": "from $1.98/hr for 2x A100 (lowest of 26 verified offers)",
+   "derivation": "1.9756 / 2",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -3242,7 +3242,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -3262,7 +3262,7 @@
    "availability_note": "Page: persistent GPU machines, ready to SSH into in minutes",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://thundercompute.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3271,18 +3271,18 @@
    "provider": "Vast.ai",
    "gpu": "A100",
    "variant": "PCIe 48GB (marketplace)",
-   "gpus_per_unit": "1",
-   "price_usd_per_gpu_hr": "1.2031",
+   "gpus_per_unit": "2",
+   "price_usd_per_gpu_hr": "1.2016",
    "price_type": "on_demand",
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $1.20/hr for 1x A100 (lowest of 1 verified offer)",
-   "derivation": "",
+   "price_as_listed": "from $2.40/hr for 2x A100 (lowest of 2 verified offers)",
+   "derivation": "2.4031 / 2",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -3302,7 +3302,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.massedcompute.com/pricing/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Page does not state region or availability. Prices are for the instance shown."
@@ -3322,7 +3322,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3342,7 +3342,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.massedcompute.com/pricing/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Page does not state region or availability. Prices are for the instance shown."
@@ -3362,7 +3362,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3382,7 +3382,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3402,7 +3402,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3422,7 +3422,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3442,7 +3442,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3462,7 +3462,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3482,7 +3482,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3502,7 +3502,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3522,7 +3522,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -3542,7 +3542,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -3562,7 +3562,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -3582,7 +3582,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -3602,7 +3602,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3642,7 +3642,7 @@
    "availability_note": "Instances: page says deploy in minutes, self-serve, first-come access. Reserved and clusters: contact sales.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://lambda.ai/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3662,7 +3662,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -3702,10 +3702,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: Compute - GPU - A100 - v2. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: Compute - GPU - A100 - v2. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Microsoft Azure",
@@ -3722,7 +3722,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -3742,7 +3742,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3762,7 +3762,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -3782,7 +3782,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -3802,7 +3802,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -3822,7 +3822,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -3842,7 +3842,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -3862,7 +3862,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -3882,7 +3882,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -3902,7 +3902,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -3922,7 +3922,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Reserved price is 'starting from'. Term length is not shown."
@@ -3942,7 +3942,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -3962,7 +3962,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -3982,7 +3982,7 @@
    "availability_note": "Quota and capacity approval apply; not shown by the price API",
    "lead_time_class": "unknown",
    "source_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
    "notes": "Retail list price, US dollars, Linux, pay as you go."
@@ -4002,7 +4002,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.hyperstack.cloud/gpu-pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": ""
@@ -4022,7 +4022,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -4031,18 +4031,18 @@
    "provider": "Vast.ai",
    "gpu": "L40S",
    "variant": "48GB (marketplace)",
-   "gpus_per_unit": "2",
+   "gpus_per_unit": "1",
    "price_usd_per_gpu_hr": "0.6015",
    "price_type": "on_demand",
    "term": "none",
    "region": "global marketplace",
    "billing_unit": "per second, market price",
-   "price_as_listed": "from $1.20/hr for 2x L40S (lowest of 13 verified offers)",
-   "derivation": "1.2030 / 2",
+   "price_as_listed": "from $0.60/hr for 1x L40S (lowest of 11 verified offers)",
+   "derivation": "",
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://cloud.vast.ai/create/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "public_api",
    "confidence": "medium",
    "notes": "Market-set by independent hosts; changes by the minute. Lowest verified on-demand offer with host reliability 98%+ at fetch time, read from Vast.ai's public offer search."
@@ -4062,7 +4062,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.massedcompute.com/pricing/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Page does not state region or availability. Prices are for the instance shown."
@@ -4082,7 +4082,7 @@
    "availability_note": "Pods page lists Community Cloud and Secure Cloud tabs. The static page text does not say which tier the shown price is.",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.runpod.io/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Cloud tier of the displayed price is not stated in the page text. Reserved: contact enterprise sales."
@@ -4102,7 +4102,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -4122,7 +4122,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -4142,7 +4142,7 @@
    "availability_note": "Reserved and committed: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "'from' means the lowest configuration shown."
@@ -4162,7 +4162,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://www.digitalocean.com/pricing/gpu-droplets",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -4182,7 +4182,7 @@
    "availability_note": "Reserved and committed: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "'from' means the lowest configuration shown."
@@ -4222,7 +4222,7 @@
    "availability_note": "Reserved: from 1 month, custom quote (talk to sales)",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -4242,7 +4242,7 @@
    "availability_note": "Reserved and committed capacity: contact sales",
    "lead_time_class": "unknown",
    "source_url": "https://www.coreweave.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -4262,10 +4262,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: Compute - GPU - L40S. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: Compute - GPU - L40S. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Amazon Web Services",
@@ -4302,7 +4302,7 @@
    "availability_note": "",
    "lead_time_class": "instant_self_serve",
    "source_url": "https://modal.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Serverless billing, not a rented instance. Only pay while running."
@@ -4322,7 +4322,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -4342,7 +4342,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -4362,7 +4362,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -4382,7 +4382,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.civo.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": "Small and Extra Large sizes only are read. N/A cells are skipped."
@@ -4402,7 +4402,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Dynamic spot-like price, 'from' is the lowest seen at fetch time."
@@ -4422,7 +4422,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.nebius.com/prices",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Dynamic spot-like price, 'from' is the lowest seen at fetch time."
@@ -4442,7 +4442,7 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://verda.com/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""
@@ -4462,7 +4462,7 @@
    "availability_note": "Page: contact sales to lock in guaranteed resources at lowest rates",
    "lead_time_class": "unknown",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "medium",
    "notes": "Price column read by position (the page lists models and prices in separate blocks). Verify before relying on it."
@@ -4482,10 +4482,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: OCI - Compute - GPU - MI300X. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: OCI - Compute - GPU - MI300X. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Daytona",
@@ -4522,10 +4522,10 @@
    "availability_note": "",
    "lead_time_class": "unknown",
    "source_url": "https://www.oracle.com/cloud/price-list/",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "official_api",
    "confidence": "high",
-   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-03T13:46:57.303Z. Part: OCI- Compute - GPU - MI355X. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
+   "notes": "Oracle Cloud Price List API, lastUpdated 2026-12-10T17:15:23.037Z. Part: OCI- Compute - GPU - MI355X. GPU memory size is not stated in the price list. Capacity must be requested; not shown by the price list."
   },
   {
    "provider": "Daytona",
@@ -4562,7 +4562,7 @@
    "availability_note": "",
    "lead_time_class": "contact_sales",
    "source_url": "https://www.crusoe.ai/cloud/pricing",
-   "date_checked": "2026-12-08",
+   "date_checked": "2026-12-15",
    "fetch_method": "html_static",
    "confidence": "high",
    "notes": ""

@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-22",
+ "gpus": {
+  "H100": {
+   "min": 1.6011,
+   "median": 3.99,
+   "max": 12.29,
+   "n": 31,
+   "providers": 18
+  },
+  "H200": {
+   "min": 3.3444,
+   "median": 5.345,
+   "max": 10.0,
+   "n": 14,
+   "providers": 13
+  },
+  "B200": {
+   "min": 3.69,
+   "median": 8.5,
+   "max": 14.38,
+   "n": 15,
+   "providers": 12
+  },
+  "A100": {
+   "min": 0.3678,
+   "median": 1.99,
+   "max": 4.24,
+   "n": 29,
+   "providers": 13
+  },
+  "L40S": {
+   "min": 0.7215,
+   "median": 1.552,
+   "max": 3.7664,
+   "n": 13,
+   "providers": 11
+  },
+  "B300": {
+   "min": 7.49,
+   "median": 10.0,
+   "max": 18.8,
+   "n": 11,
+   "providers": 11
+  },
+  "GB200": {
+   "min": 13.77,
+   "median": 16.0,
+   "max": 27.04,
+   "n": 3,
+   "providers": 3
+  },
+  "GB300": {
+   "min": 17.42,
+   "median": 17.71,
+   "max": 18.0,
+   "n": 2,
+   "providers": 2
+  },
+  "MI300X": {
+   "min": 2.59,
+   "median": 3.45,
+   "max": 6.0,
+   "n": 3,
+   "providers": 3
+  },
+  "MI355X": {
+   "min": 5.99,
+   "median": 7.295,
+   "max": 8.6,
+   "n": 2,
+   "providers": 2
+  },
+  "RTX PRO 6000": {
+   "min": 1.8,
+   "median": 2.69,
+   "max": 5.42,
+   "n": 7,
+   "providers": 6
+  }
+ }
+}
